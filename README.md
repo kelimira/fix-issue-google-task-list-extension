@@ -2,6 +2,12 @@
 
 Chrome and Edge (Manifest V3) toolbar popup for Google Tasks: see your tasks, check them off, and add new ones.
 
+## Documentation
+
+- [User guide](docs/USER-GUIDE.md): signing in, daily use, and troubleshooting.
+- [Tutorial](TUTORIAL.md): architecture, design decisions, source layout, lab, and how to extend it.
+- [Changelog](CHANGELOG.md).
+
 ## Setup
 
 1. In [Google Cloud Console](https://console.cloud.google.com/), create a project and enable the **Google Tasks API**.
