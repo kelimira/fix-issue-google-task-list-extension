@@ -1,0 +1,8 @@
+node_modules
+dist
+coverage
+.env.local
+test-results
+playwright-report
+dist-e2e
+dist-e2e-unconfigured

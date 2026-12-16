@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Google Tasks Quick Access",
+  "version": "1.0.0",
+  "minimum_chrome_version": "116",
+  "action": { "default_popup": "popup.html", "default_title": "Google Tasks" },
+  "background": { "service_worker": "background.js", "type": "module" },
+  "permissions": ["identity", "storage"],
+  "host_permissions": ["https://tasks.googleapis.com/*", "https://oauth2.googleapis.com/*"],
+  "icons": { "16": "icons/16.png", "48": "icons/48.png", "128": "icons/128.png" },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'none'; base-uri 'none'; connect-src 'self' https://tasks.googleapis.com https://oauth2.googleapis.com"
+  }
+}

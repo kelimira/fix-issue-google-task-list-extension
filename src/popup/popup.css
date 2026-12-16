@@ -1,0 +1,20 @@
+html, body { margin: 0; width: 360px; height: 500px; overflow: auto; background: var(--bg-0); color: var(--fg); font-family: var(--font-sans); }
+.gt-btn { font: inherit; padding: 4px 10px; border-radius: var(--r-md); border: 1px solid var(--border-strong); background: var(--bg-1); color: var(--fg); cursor: pointer; }
+.gt-btn:hover:not(:disabled) { background: var(--bg-hover); }
+.gt-btn:disabled { opacity: .5; cursor: not-allowed; }
+.gt-btn-primary { background: var(--brand-accent); border-color: var(--brand-accent); color: var(--brand-accent-fg); }
+.gt-btn-primary:hover:not(:disabled) { background: var(--brand-accent-hover); }
+.gt-list, .gt-skeleton { list-style: none; margin: 0; padding: 0; }
+.gt-row { display: flex; justify-content: space-between; gap: 8px; padding: 6px 0; border-bottom: 1px solid var(--border-soft); }
+.gt-row-label { display: flex; gap: 8px; align-items: flex-start; min-width: 0; }
+.gt-row-title { overflow-wrap: anywhere; }
+.gt-row.is-done .gt-row-title { text-decoration: line-through; color: var(--fg-mute); }
+.gt-row-due { color: var(--fg-mute); white-space: nowrap; font-size: 12px; }
+.gt-skeleton-row { height: 20px; margin: 10px 0; border-radius: var(--r-sm); background: var(--bg-2); }
+.gt-empty { color: var(--fg-mute); text-align: center; margin: 24px 0; }
+.gt-error { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; }
+.gt-add { display: flex; gap: 6px; }
+.gt-add input { flex: 1; min-width: 0; font: inherit; padding: 4px 8px; border-radius: var(--r-md); border: 1px solid var(--border-strong); background: var(--bg-1); color: var(--fg); }
+.gt-add input:focus-visible, .gt-btn:focus-visible { outline: 2px solid var(--ring); outline-offset: 1px; }
+.gt-live { min-height: 1px; }
+.gt-visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
